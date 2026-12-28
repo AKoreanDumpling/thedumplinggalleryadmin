@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gallery Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Gallery Admin</h1>
+  <p id="status"></p>
+
+  <section>
+    <h2>Access Codes JSON (config/albums.json)</h2>
+    <textarea id="json-editor" rows="10" cols="60"></textarea><br />
+    <button id="load-json-btn">Reload JSON</button>
+    <button id="save-json-btn">Save JSON</button>
+  </section>
+
+  <section>
+    <h2>Folders</h2>
+    <input type="text" id="new-folder-input" placeholder="folder name e.g. autumn" />
+    <button id="create-folder-btn">Create Folder</button>
+    <div id="folders-list"></div>
+  </section>
+
+  <section>
+    <h2>Upload Files</h2>
+    <input type="text" id="upload-folder-input" placeholder="target folder e.g. autumn/" />
+    <input type="file" id="file-input" multiple />
+    <button id="upload-btn">Upload</button>
+  </section>
+
+  <section>
+    <h2>Objects in Bucket</h2>
+    <button id="refresh-objects-btn">Refresh List</button>
+    <pre id="objects-list"></pre>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
